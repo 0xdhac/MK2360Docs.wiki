@@ -4,7 +4,7 @@
 * If you have a real controller plugged into your PC, either **don't touch it while your game is up**, or **unplug it**. A real controller can cause the program to not work.
 * You need to set the joystick deadzone for the game you're on to 0.0 for the aiming to feel smooth. If you're using this on Fortnite, here is a [tutorial][DeadzoneTutorial].
 
-# Setting up your binds
+# Binds
 * This may seem confusing but it will make sense to you, don't worry. The point of the program itself is to map your desired keyboard keys to send Xbox 360 controller inputs. So say for example you want to **Jump** with your **Spacebar** by sending the Xbox Controller **A** button. In the program itself, you want to bind your **Spacebar** to the **A** controller button. Here is a demonstration:
 
 ![](https://imgur.com/uCzToZO.gif)
