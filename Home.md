@@ -7,8 +7,45 @@
 # Setting up your binds
 * This may seem confusing but it will make sense to you, don't worry. The point of the program itself is to map your desired keyboard keys to send Xbox 360 controller inputs. So say for example you want to **Jump** with your **Spacebar** by sending the Xbox Controller **A** button. In the program itself, you want to bind your **Spacebar** to the **A** controller button. Here is a demonstration:
 
-![](blob:https://imgur.com/32e03d37-50b5-442b-84d6-d3d017ceab1c)
+![](https://imgur.com/uCzToZO.gif)
 
+* The program comes with a configuration for Fortnite, so you don't need to do any of this stuff unless you really wanted to. If you ever wonder what keyboard button presses what controller button. Just click the controller button inside MK2360 and it will show you on the left:
+
+![](https://imgur.com/Af2WSgB.gif)
+
+* Next up is your in-game settings. There are quite a few settings you need to change here. And I will show you all of them that I personally use.
+
+***
+
+Set your Controller Sensitivity X and Controller Sensitivity Y to a high number like mine. Keep your ADS/Scope sensitivity low, and building/edit mode sensitivity high.
+
+![](https://i.imgur.com/qaLjtbz.png)
+
+***
+
+![](https://imgur.com/l9hvwKD.png)
+
+***
+
+![](https://imgur.com/ihTwxu3.png)
+
+***
+
+![](https://imgur.com/20bk1gT.png)
+
+***
+
+![](https://imgur.com/orWqMsg.png)
+
+***
+
+![](https://imgur.com/TbhW0ux.png)
+
+***
+
+These number should both read 0.0 if you followed the deadzone tutorial from earlier.
+
+![](https://imgur.com/9jTnOrf.png)
 [.NET Framework]: https://dotnet.microsoft.com/download/dotnet-framework/net472
 [Interception]: https://github.com/oblitum/Interception
 [ScpDriverInterface]: https://github.com/mogzol/ScpDriverInterface
