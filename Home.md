@@ -1,3 +1,6 @@
+# Download
+[Here is the download link to the most recent version.][Download]
+
 # How to set up
 * Make sure you have a recent version of [.NET Framework].
 * Run the SETUP.bat file. This will install the [Interception] and [ScpDriverInterface] drivers needed to make this program function. If you wish to undo this and not use MK2360. Run the UNINSTALL.bat file.
@@ -55,4 +58,4 @@ These number should both read 0.0 if you followed the deadzone tutorial from ear
 [Interception]: https://github.com/oblitum/Interception
 [ScpDriverInterface]: https://github.com/mogzol/ScpDriverInterface
 [DeadzoneTutorial]: https://youtu.be/fJDWhtRR3t0
-
+[Download]: https://www.dropbox.com/s/pl9sof2tkbi15lj/MK2360.zip?dl=1
