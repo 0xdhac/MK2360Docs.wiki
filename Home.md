@@ -1,6 +1,9 @@
 # Download
 [Here is the download link to the most recent version.][Download]
 
+# Gaining access
+* To gain access to use the program, you need to Purchase it. To do that, you should run the program and click **Purchase**. The current payment methods I accept are Bitcoin and Paypal. And the current price is $5 USD.
+
 # How to set up
 * Make sure you have a recent version of [.NET Framework].
 * Run the SETUP.bat file. This will install the [Interception] and [ScpDriverInterface] drivers needed to make this program function. If you wish to undo this and not use MK2360. Run the UNINSTALL.bat file.
