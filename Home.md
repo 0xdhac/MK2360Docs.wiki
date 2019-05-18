@@ -49,7 +49,7 @@ These number should both read 0.0 if you followed the deadzone tutorial from ear
 
 # Using it
 
-* Once you've gotten to this point, all you need to do is hit the blue Start button on the MK2360 program to enter **Controller mode**. It does not matter if you do this after or before starting the game, you can hit that button whenever you feel like it. If at any point you feel like you lost control and nothing is working (which shouldn't happen except maybe when trying to minimize) you can simply press the **Killswitch** bind, which can be found on the left side of the program, to exit controller mode.
+* Once you've gotten to this point, all you need to do is hit the blue Start button on the MK2360 program to enter **Controller mode**. It does not matter if you do this after or before starting the game, you can hit that button whenever you feel like it. If at any point you feel like you lost control and nothing is working (which shouldn't happen) you can simply press the **Killswitch** bind, which can be found on the left side of the program, to exit controller mode. If you don't know what buttons do what, you simply need to refer to the program and just click the button and it will tell you on the left as demonstrated earlier in the tutorial.
 
 [.NET Framework]: https://dotnet.microsoft.com/download/dotnet-framework/net472
 [Interception]: https://github.com/oblitum/Interception
