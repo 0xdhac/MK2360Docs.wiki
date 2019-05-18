@@ -1,3 +1,6 @@
+# What is this
+The MK2360 program is a tool that allows anyone running Windows to emulate an Xbox 360 Controller with their Keyboard and Mouse in any video game that supports controllers.
+
 # Download
 [Here is the download link to the most recent version.][Download]
 
