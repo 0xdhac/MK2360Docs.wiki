@@ -46,6 +46,7 @@ Set your Controller Sensitivity X and Controller Sensitivity Y to a high number 
 These number should both read 0.0 if you followed the deadzone tutorial from earlier.
 
 ![](https://imgur.com/9jTnOrf.png)
+
 [.NET Framework]: https://dotnet.microsoft.com/download/dotnet-framework/net472
 [Interception]: https://github.com/oblitum/Interception
 [ScpDriverInterface]: https://github.com/mogzol/ScpDriverInterface
